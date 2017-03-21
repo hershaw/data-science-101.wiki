@@ -9,17 +9,16 @@ Data Science 101 - Part 2 Data Cleaning
 
 ### Finding data problems
 
-- Missing data
+- Missing / repeated data
     - count nulls
     - plot the % nulls in each feature
+    - `df.duplicate`
 - Outliers
     - histograms
     - scatter plots (punting on this for now)
     - 2 or 3 sigma rules
     - p01, p99
     - Hugo's algorithm
-- Repeated data
-    - `df.duplicate`
 
 ## Dealing with Data problems
 
