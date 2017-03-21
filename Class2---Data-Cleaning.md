@@ -32,3 +32,28 @@ The correct ways to do this depends, here are some of the things you can do
     - Differences between numerical and categorical
     - median, mean, value
     - Drop column if too many are missing
+
+## Datasets
+
+### for examples
+
+A Dataframe with 3 columns and 100 rows
+
+- `age`
+  - not normally distrubuted
+  - 5% nulls
+  - 3% ambiguous outliers
+  - 5% clear outliers (outside of p01, p99)
+- `gender`
+  - 40% 'male'
+  - 55% 'female'
+  - 2% 'MALE'
+  - 3% `null`
+- `height`
+  - normally distributed
+  - 3% 2-sigma outliers
+  - 2% 3-sigma outliers
+
+### real-world (titanic)
+
+There are some nulls that already exist in the data but we will need to introduce some outliers / problems ourselves.
