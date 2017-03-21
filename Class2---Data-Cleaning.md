@@ -15,10 +15,10 @@ Data Science 101 - Part 2 Data Cleaning
     - `df.duplicate`
 - Outliers
     - histograms
-    - scatter plots (punting on this for now)
     - 2 or 3 sigma rules
     - p01, p99
-    - Hugo's algorithm
+    - [Hugo's algorithm](http://stackoverflow.com/questions/22354094/pythonic-way-of-detecting-outliers-in-one-dimensional-observation-data)
+    - scatter plots (punting on this for now)
 
 ## Dealing with Data problems
 
@@ -56,3 +56,20 @@ A Dataframe with 3 columns and 100 rows
 ### real-world (titanic)
 
 There are some nulls that already exist in the data but we will need to introduce some outliers / problems ourselves.
+
+
+# presentations
+
+1. Intro / agenda (Sam)
+  - Motivation
+  - Describe schedule
+1. Detecting data problems (Pedro)
+  - definition of data problems
+  - what is a null
+  - what is an outlier
+    - sigma rules, percentiles, etc.
+1. Cleaning data (Hugo)
+  - creating and subsetting data with pandas masks
+    - array of bools that are created with regular python inequalities or equalities
+    - subset data on series, dataframes
+  - 
