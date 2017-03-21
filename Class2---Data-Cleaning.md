@@ -14,7 +14,7 @@ Data Science 101 - Part 2 Data Cleaning
     - plot the % nulls in each feature
 - Outliers
     - histograms
-    - scatter plots
+    - scatter plots (punting on this for now)
     - 2 or 3 sigma rules
     - p01, p99
     - Hugo's algorithm
