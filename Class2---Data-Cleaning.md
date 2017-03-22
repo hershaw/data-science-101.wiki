@@ -58,18 +58,28 @@ A Dataframe with 3 columns and 100 rows
 There are some nulls that already exist in the data but we will need to introduce some outliers / problems ourselves.
 
 
-# presentations
+## presentations
 
 1. Intro / agenda (Sam)
-  - Motivation
-  - Describe schedule
+    - Motivation
+    - Describe schedule
 1. Detecting data problems (Pedro)
-  - definition of data problems
-  - what is a null
-  - what is an outlier
-    - sigma rules, percentiles, etc.
+    - definition of data problems
+    - what is a null
+    - what is an outlier
+        - sigma rules, percentiles, etc.
+        - Hugo's algorithm when using percentiles becomes problematic
 1. Cleaning data (Hugo)
-  - creating and subsetting data with pandas masks
-    - array of bools that are created with regular python inequalities or equalities
-    - subset data on series, dataframes
-  - 
+    - creating and subsetting data with pandas masks
+        - array of bools that are created with regular python inequalities or equalities
+        - subset data on series, dataframes
+    - using the masks to clean data
+        - dropping rows / columns
+        - imputing data in the series
+
+## notebooks
+
+TODO
+
+
+
