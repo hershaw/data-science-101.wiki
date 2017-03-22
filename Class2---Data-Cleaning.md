@@ -1,5 +1,24 @@
 Data Science 101 - Part 2 Data Cleaning
 
+## organizers TODO
+
+- We will work in the branch `class2`
+- The directory structure will be as follows:
+```
+└── class2
+    ├── 00-detection
+    │   ├── examples
+    │   │   ├── 00-missing-and-repeated.ipynb
+    │   │   └── 01-outliers.ipynb
+    │   └── titanic
+    └── 01-clean
+        ├── examples
+        │   ├── 00-masks.ipynb
+        │   ├── 01-kill.ipynb
+        │   └── 02-impute.ipynb
+        └── titanic
+```
+
 ## Detecting data problems
 
 ### Defining data problems
