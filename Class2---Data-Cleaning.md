@@ -2,6 +2,14 @@ Data Science 101 - Part 2 Data Cleaning
 
 ## organizers TODO
 
+### For Sam
+
+- split up Pedro's notebook into the `missing-and-repeated` and `outliers` notebooks.
+- create the READMEs in each of the directories
+  - explain what the directory is for
+  - provide a few code snippets to get them started
+- make sure that the data is easy to import 
+
 - We will work in the branch `class2`
 - The directory structure will be as follows:
 ```
