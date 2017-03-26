@@ -10,6 +10,8 @@ Data Science 101 - Part 2 Data Cleaning
   - provide a few code snippets to get them started
 - make sure that the data is easy to import 
 
+## Class structure
+
 - We will work in the branch `class2`
 - The directory structure will be as follows:
 ```
