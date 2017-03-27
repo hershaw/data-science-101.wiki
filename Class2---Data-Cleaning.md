@@ -17,15 +17,15 @@ Data Science 101 - Part 2 Data Cleaning
 ```
 └── class2
     ├── 00-detection
-    │   ├── examples
-    │   │   ├── 00-missing-and-repeated.ipynb
-    │   │   └── 01-outliers.ipynb
-    │   └── titanic
+    │   ├── examples
+    │   │   ├── 00-pandas-masks.ipynb
+    │   │   ├── 01-missing-and-repeated.ipynb
+    │   │   └── 02-outliers.ipynb
+    │   └── titanic
     └── 01-clean
         ├── examples
-        │   ├── 00-masks.ipynb
-        │   ├── 01-kill.ipynb
-        │   └── 02-impute.ipynb
+        │   ├── 01-kill.ipynb
+        │   └── 02-impute.ipynb
         └── titanic
 ```
 
